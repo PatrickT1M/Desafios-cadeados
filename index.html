@@ -1,61 +1,50 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadeados</title>
     <link rel="stylesheet" href="assets/src/css/style.css">
 </head>
+
 <body>
 
     <h1>Desafio Secreto</h1>
     <div class="container-cadeados">
-    <div class="cadeado-item">
-        <img id="cadeado-1" class="cadeado fechado" 
-             src="cadeado-fechado.png" 
-             data-senha="senha123" 
-             data-dica="É uma sequência numérica simples de 1 a 3."
-             alt="Cadeado Fechado">
-    </div>
+        <div class="cadeado-item">
+            <img id="cadeado-1" class="cadeado fechado" src="cadeado-fechado.png" data-senha="herbicida"
+                data-dica="Limpador das invasoras usado com cuidado ou polui o leito." alt="Cadeado Fechado">
+        </div>
 
-    <div class="cadeado-item">
-        <img id="cadeado-2" class="cadeado fechado" 
-             src="cadeado-fechado.png" 
-             data-senha="chaves" 
-             data-dica="O que você precisa para abrir um cadeado?"
-             alt="Cadeado Fechado">
-    </div>
-    
-    <div class="cadeado-item">
-        <img id="cadeado-3" class="cadeado fechado" 
-             src="cadeado-fechado.png" 
-             data-senha="4567" 
-             data-dica="Quatro números no meio da sequência de 1 a 9."
-             alt="Cadeado Fechado">
-    </div>
+        <div class="cadeado-item">
+            <img id="cadeado-2" class="cadeado fechado" src="cadeado-fechado.png" data-senha="gotejamento" data-dica="Cada gota conta, entrega água ponto a ponto
+." alt="Cadeado Fechado">
+        </div>
 
-    <div class="cadeado-item">
-        <img id="cadeado-4" class="cadeado fechado" 
-             src="cadeado-fechado.png" 
-             data-senha="segredo" 
-             data-dica="É o que você está tentando descobrir!"
-             alt="Cadeado Fechado">
-    </div>
+        <div class="cadeado-item">
+            <img id="cadeado-3" class="cadeado fechado" src="cadeado-fechado.png" data-senha="fitopatologia" data-dica="Microscópio releva quem rouba a seiva
+." alt="Cadeado Fechado">
+        </div>
 
-    <div class="cadeado-item">
-        <img id="cadeado-5" class="cadeado fechado" 
-             src="cadeado-fechado.png" 
-             data-senha="abertura" 
-             data-dica="Sinônimo de 'início' ou 'destrancamento'."
-             alt="Cadeado Fechado">
+        <div class="cadeado-item">
+            <img id="cadeado-4" class="cadeado fechado" src="cadeado-fechado.png" data-senha="aração" data-dica="Rastro que o trator escreve, abrigo da semente
+." alt="Cadeado Fechado">
+        </div>
+
+        <div class="cadeado-item">
+            <img id="cadeado-5" class="cadeado fechado" src="cadeado-fechado.png" data-senha="sulco"
+                data-dica="Sou como a linha no caderno da terra, guiando onde a semente deve repousar."
+                alt="Cadeado Fechado">
+        </div>
     </div>
-</div>
 
     <div id="modal-senha" class="modal">
         <div class="modal-conteudo">
             <span class="fechar">&times;</span>
             <h2>Digite a Senha</h2>
-            <p id="dica-texto" class="dica-estilo"></p> <p id="mensagem-status"></p>
+            <p id="dica-texto" class="dica-estilo"></p>
+            <p id="mensagem-status"></p>
             <input type="password" id="input-senha" placeholder="Sua senha aqui">
             <button id="btn-verificar">Verificar</button>
         </div>
@@ -63,4 +52,5 @@
 
     <script src="assets/src/js/index.js"></script>
 </body>
+
 </html>
