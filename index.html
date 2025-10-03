@@ -10,18 +10,53 @@
 
     <h1>Desafio Secreto</h1>
     <div class="container-cadeados">
-        <img id="cadeado-1" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" height="100" data-senha="senha123" alt="Cadeado Fechado">
-        <img id="cadeado-2" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" height="100" data-senha="chaves" alt="Cadeado Fechado">
-        <img id="cadeado-3" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" height="100" data-senha="4567" alt="Cadeado Fechado">
-        <img id="cadeado-4" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" height="100" data-senha="segredo" alt="Cadeado Fechado">
-        <img id="cadeado-5" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" height="100" data-senha="abertura" alt="Cadeado Fechado">
+    <div class="cadeado-item">
+        <img id="cadeado-1" class="cadeado fechado" 
+             src="cadeado-fechado.png" 
+             data-senha="senha123" 
+             data-dica="É uma sequência numérica simples de 1 a 3."
+             alt="Cadeado Fechado">
     </div>
+
+    <div class="cadeado-item">
+        <img id="cadeado-2" class="cadeado fechado" 
+             src="cadeado-fechado.png" 
+             data-senha="chaves" 
+             data-dica="O que você precisa para abrir um cadeado?"
+             alt="Cadeado Fechado">
+    </div>
+    
+    <div class="cadeado-item">
+        <img id="cadeado-3" class="cadeado fechado" 
+             src="cadeado-fechado.png" 
+             data-senha="4567" 
+             data-dica="Quatro números no meio da sequência de 1 a 9."
+             alt="Cadeado Fechado">
+    </div>
+
+    <div class="cadeado-item">
+        <img id="cadeado-4" class="cadeado fechado" 
+             src="cadeado-fechado.png" 
+             data-senha="segredo" 
+             data-dica="É o que você está tentando descobrir!"
+             alt="Cadeado Fechado">
+    </div>
+
+    <div class="cadeado-item">
+        <img id="cadeado-5" class="cadeado fechado" 
+             src="cadeado-fechado.png" 
+             data-senha="abertura" 
+             data-dica="Sinônimo de 'início' ou 'destrancamento'."
+             alt="Cadeado Fechado">
+    </div>
+</div>
 
     <div id="modal-senha" class="modal">
         <div class="modal-conteudo">
             <span class="fechar">&times;</span>
             <h2>Digite a Senha</h2>
-            <p id="mensagem-status"></p> <input type="password" id="input-senha" placeholder="Sua senha aqui">
+            <p id="dica-texto" class="dica-estilo"></p> <p id="mensagem-status"></p>
+            <input type="password" id="input-senha" placeholder="Sua senha aqui">
             <button id="btn-verificar">Verificar</button>
         </div>
     </div>

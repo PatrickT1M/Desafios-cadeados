@@ -5,16 +5,23 @@ document.addEventListener('DOMContentLoaded', () => {
     const verificarBtn = document.getElementById('btn-verificar');
     const inputSenha = document.getElementById('input-senha');
     const statusMensagem = document.getElementById('mensagem-status');
+    const dicaTexto = document.getElementById('dica-texto'); 
 
     let cadeadoAtual = null; 
 
+
     cadeados.forEach(cadeado => {
         cadeado.addEventListener('click', function() {
-    
+
             if (this.classList.contains('fechado')) {
                 cadeadoAtual = this; 
                 inputSenha.value = ''; 
                 statusMensagem.textContent = ''; 
+                
+
+                const dica = cadeadoAtual.getAttribute('data-dica');
+                dicaTexto.textContent = `Dica: ${dica}`; 
+                
                 modal.style.display = 'flex';
                 inputSenha.focus();
             }
@@ -42,12 +49,10 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!cadeadoAtual) return; 
 
         const senhaDigitada = inputSenha.value;
-
         const senhaCorreta = cadeadoAtual.getAttribute('data-senha');
 
-        if (senhaDigitada === senhaCorreta) {
-           
-            cadeadoAtual.src = 'assets/src/images/cadeado_aberto-sem-fundo.png'; 
+        if (senhaDigitada.toLowerCase() === senhaCorreta.toLowerCase()) {
+            cadeadoAtual.src = 'cadeado-aberto.png'; 
             cadeadoAtual.classList.remove('fechado');
             cadeadoAtual.classList.add('aberto');
             cadeadoAtual.alt = 'Cadeado Aberto';
@@ -55,21 +60,18 @@ document.addEventListener('DOMContentLoaded', () => {
             statusMensagem.textContent = 'Acesso Liberado!';
             statusMensagem.style.color = 'green';
 
-          
             setTimeout(() => {
                 modal.style.display = 'none';
                 cadeadoAtual = null;
             }, 800);
 
         } else {
-          
             statusMensagem.textContent = 'Senha Inválida! Tente Novamente.';
             statusMensagem.style.color = 'red';
             inputSenha.value = ''; 
             inputSenha.focus();
         }
     }
-
 
     window.addEventListener('click', (event) => {
         if (event.target === modal) {
