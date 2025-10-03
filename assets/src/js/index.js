@@ -52,7 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const senhaCorreta = cadeadoAtual.getAttribute('data-senha');
 
         if (senhaDigitada.toLowerCase() === senhaCorreta.toLowerCase()) {
-            cadeadoAtual.src = 'cadeado-aberto.png'; 
+            cadeadoAtual.src = 'assets/src/images/cadeado_aberto-sem-fundo.png'; 
             cadeadoAtual.classList.remove('fechado');
             cadeadoAtual.classList.add('aberto');
             cadeadoAtual.alt = 'Cadeado Aberto';
