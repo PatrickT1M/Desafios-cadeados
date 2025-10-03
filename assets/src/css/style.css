@@ -1,0 +1,148 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f4f9;
+    padding: 20px; 
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.container-cadeados {
+
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 20px; 
+    max-width: 800px; 
+    width: 100%; 
+}
+
+.cadeado {
+    width: 120px; 
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+.cadeado:hover {
+    transform: scale(1.05);
+}
+
+.aberto {
+    opacity: 0.7;
+    cursor: default;
+}
+
+
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6); 
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-conteudo {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    width: 90%;
+    max-width: 350px;
+    text-align: center;
+}
+
+.fechar {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.fechar:hover,
+.fechar:focus {
+    color: #000;
+    text-decoration: none;
+}
+
+#input-senha {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin: 10px 0 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; 
+}
+
+#btn-verificar {
+    background-color: #5cb85c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#btn-verificar:hover {
+    background-color: #4cae4c;
+}
+
+#mensagem-status {
+    height: 1.2em;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+
+@media (max-width: 600px) {
+    
+    
+    .container-cadeados {
+        
+        gap: 15px;
+    }
+    
+    .cadeado {
+        width: 80px; 
+    }
+    
+    .cadeado-item {
+        flex-basis: calc(33.33% - 15px); 
+    }
+}
+
+@media (max-width: 400px) {
+
+    
+    .cadeado {
+        width: 100px;
+    }
+
+    .cadeado-item {
+        flex-basis: calc(50% - 15px); 
+    }
+}

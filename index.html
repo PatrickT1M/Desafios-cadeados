@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadeados</title>
+    <link rel="stylesheet" href="assets/src/css/style.css">
+</head>
+<body>
+
+    <h1>Desafio Secreto</h1>
+    <div class="container-cadeados">
+        <img id="cadeado-1" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" height="100" data-senha="senha123" alt="Cadeado Fechado">
+        <img id="cadeado-2" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" height="100" data-senha="chaves" alt="Cadeado Fechado">
+        <img id="cadeado-3" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" height="100" data-senha="4567" alt="Cadeado Fechado">
+        <img id="cadeado-4" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" height="100" data-senha="segredo" alt="Cadeado Fechado">
+        <img id="cadeado-5" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" height="100" data-senha="abertura" alt="Cadeado Fechado">
+    </div>
+
+    <div id="modal-senha" class="modal">
+        <div class="modal-conteudo">
+            <span class="fechar">&times;</span>
+            <h2>Digite a Senha</h2>
+            <p id="mensagem-status"></p> <input type="password" id="input-senha" placeholder="Sua senha aqui">
+            <button id="btn-verificar">Verificar</button>
+        </div>
+    </div>
+
+    <script src="assets/src/js/index.js"></script>
+</body>
+</html>
