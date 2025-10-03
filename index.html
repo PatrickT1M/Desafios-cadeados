@@ -12,28 +12,34 @@
 <body>
 
     <h1>Desafio Secreto</h1>
+    
+    <div id="cronometro">Tempo: 00:00</div>
+    
     <div class="container-cadeados">
         <div class="cadeado-item">
-            <img id="cadeado-1" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" data-senha="herbicida"
-                data-dica="Limpador das invasoras usado com cuidado ou polui o leito." alt="Cadeado Fechado">
+            <img id="cadeado-1" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png"
+                data-senha="herbicida" data-dica="Limpador das invasoras usado com cuidado ou polui o leito."
+                alt="Cadeado Fechado">
         </div>
 
         <div class="cadeado-item">
-            <img id="cadeado-2" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" data-senha="aração" data-dica="Rastro que o trator escreve, abrigo da semente
-." alt="Cadeado Fechado">
+            <img id="cadeado-2" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png"
+                data-senha="aração" data-dica="Rastro que o trator escreve, abrigo da semente." alt="Cadeado Fechado">
         </div>
 
         <div class="cadeado-item">
-            <img id="cadeado-3" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" data-senha="gotejamento" data-dica="cada gota conta, entrega água ponto a ponto" alt="Cadeado Fechado">
+            <img id="cadeado-3" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png"
+                data-senha="gotejamento" data-dica="cada gota conta, entrega água ponto a ponto" alt="Cadeado Fechado">
         </div>
 
         <div class="cadeado-item">
-            <img id="cadeado-4" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" data-senha="fitopatologia" data-dica="Microscópio releva quem rouba a seiva
-." alt="Cadeado Fechado">
+            <img id="cadeado-4" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png"
+                data-senha="fitopatologia" data-dica="Microscópio releva quem rouba a seiva." alt="Cadeado Fechado">
         </div>
 
         <div class="cadeado-item">
-            <img id="cadeado-5" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png" data-senha="sulco"
+            <img id="cadeado-5" class="cadeado fechado" src="assets/src/images/cadeado_fechado-sem-fundo.png"
+                data-senha="sulco"
                 data-dica="Sou como a linha no caderno da terra, guiando onde a semente deve repousar."
                 alt="Cadeado Fechado">
         </div>
@@ -50,6 +56,14 @@
         </div>
     </div>
 
+    <div id="tela-comemoracao" class="tela-final">
+        <div class="mensagem-final">
+            <h2>🎉 Parabéns! Todos os Cadeados Abertos! 🎉</h2>
+            <p>Você desvendou todos os segredos. Missão Cumprida!</p>
+            <p id="tempo-final">Seu tempo: --</p> 
+            <button onclick="window.location.reload()">Jogar Novamente</button>
+        </div>
+    </div>
     <script src="assets/src/js/index.js"></script>
 </body>
 

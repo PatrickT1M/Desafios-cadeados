@@ -146,3 +146,86 @@ h1 {
         flex-basis: calc(50% - 15px); 
     }
 }
+
+/* --- Estilização da Tela de Comemoração --- */
+
+.tela-final {
+    display: none; /* Começa escondida */
+    position: fixed;
+    z-index: 2000; /* Acima do modal de senha (z-index: 1000) */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(40, 44, 52, 0.95); /* Fundo escuro com transparência */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    backdrop-filter: blur(5px); /* Efeito opcional de desfoque */
+}
+
+.mensagem-final {
+    background: linear-gradient(135deg, #1e90ff, #00ced1); /* Gradiente colorido */
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+    transform: scale(1);
+    animation: bounceIn 0.8s ease-out; /* Animação simples de entrada */
+}
+
+.mensagem-final h2 {
+    margin-top: 0;
+    font-size: 2.5em;
+    color: #fff;
+}
+
+.mensagem-final p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.mensagem-final button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 50px;
+    background-color: #ffcc00; /* Cor de destaque */
+    color: #333;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.mensagem-final button:hover {
+    background-color: #ff9900;
+}
+
+/* Animação para a entrada da mensagem */
+@keyframes bounceIn {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* Estilo para o Cronômetro */
+#cronometro {
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #4CAF50; /* Verde, para destacar o tempo */
+    margin: 20px auto; /* Centraliza e dá margem */
+    padding: 5px 15px;
+    border: 2px solid #4CAF50;
+    display: table; /* Faz com que o display se ajuste ao conteúdo */
+    border-radius: 5px;
+}
+
+/* Estilo para o tempo final na tela de vitória */
+#tempo-final {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #ffcc00; /* Amarelo/Dourado para destacar o resultado */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* O restante dos seus estilos... */
